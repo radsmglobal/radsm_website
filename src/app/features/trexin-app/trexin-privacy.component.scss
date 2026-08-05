@@ -1,0 +1,115 @@
+@use '../../../styles/abstracts' as *;
+
+.last-updated {
+  margin-top: var(--space-xs) !important;
+  font-size: var(--text-body-sm);
+  color: var(--color-text-muted);
+}
+
+.policy-wrapper {
+  display: grid;
+  grid-template-columns: minmax(0, 0.45fr) minmax(0, 1.55fr);
+  gap: var(--space-2xl);
+  align-items: start;
+}
+
+.policy-sidebar {
+  position: sticky;
+  top: calc(var(--size-header-height) + var(--space-md));
+  display: grid;
+  gap: var(--space-lg);
+}
+
+.policy-nav {
+  padding: var(--space-md);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-subtle);
+
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: var(--space-xs);
+  }
+
+  a {
+    display: block;
+    font-size: var(--text-body-sm);
+    color: var(--color-text-secondary);
+    font-weight: var(--font-weight-semibold);
+    transition: color 180ms ease;
+
+    &:hover {
+      color: var(--color-brand-red);
+    }
+  }
+}
+
+.policy-body {
+  section {
+    margin-bottom: var(--space-xl);
+    scroll-margin-top: calc(var(--size-header-height) + var(--space-md));
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  h3 {
+    margin: 0 0 var(--space-sm);
+    color: var(--color-ink);
+    font-size: var(--text-h3);
+    font-weight: var(--font-weight-bold);
+    border-bottom: 1px solid var(--color-border-subtle);
+    padding-bottom: var(--space-xs);
+  }
+
+  p {
+    margin: 0 0 var(--space-md);
+    color: var(--color-text-secondary);
+    line-height: var(--leading-body);
+
+    strong {
+      color: var(--color-ink);
+    }
+  }
+
+  ul, ol {
+    margin: 0 0 var(--space-md);
+    padding-left: var(--space-lg);
+    color: var(--color-text-secondary);
+    line-height: var(--leading-body);
+
+    li {
+      margin-bottom: var(--space-xs);
+    }
+  }
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+@media (max-width: 64rem) {
+  .policy-wrapper {
+    grid-template-columns: 1fr;
+    gap: var(--space-xl);
+  }
+
+  .policy-sidebar {
+    position: static;
+  }
+
+  .policy-nav {
+    display: none; // Hide local navigation menu on smaller tablet and mobile layouts
+  }
+}

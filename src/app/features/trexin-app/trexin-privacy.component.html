@@ -1,0 +1,132 @@
+<section class="page-hero page-hero--light" aria-labelledby="privacy-title">
+  <div class="page-hero__inner">
+    <p class="section-eyebrow">Legal & Compliance</p>
+    <h1 id="privacy-title">Privacy Policy for Trexin</h1>
+    <p class="last-updated">Last Updated: {{ lastUpdated }}</p>
+  </div>
+</section>
+
+<section class="content-section" aria-labelledby="policy-content-title">
+  <div class="content-section__inner">
+    <div class="policy-wrapper">
+      <div class="policy-sidebar">
+        <a class="button button--secondary" routerLink="/trexin-app">Back to Trexin App</a>
+        <nav class="policy-nav" aria-label="Policy sections">
+          <ul>
+            <li><a href="#introduction">1. Introduction</a></li>
+            <li><a href="#data-collection">2. Data Collection & Usage</a></li>
+            <li><a href="#third-party">3. Third-Party Services</a></li>
+            <li><a href="#device-permissions">4. Device Permissions</a></li>
+            <li><a href="#retention">5. Retention & Deletion</a></li>
+            <li><a href="#security">6. Data Security</a></li>
+            <li><a href="#contact">7. Contact Information</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="policy-body">
+        <h2 id="policy-content-title" class="sr-only">Trexin Privacy Policy Details</h2>
+
+        <section id="introduction">
+          <h3>1. Introduction</h3>
+          <p>
+            This Privacy Policy governs the use of the mobile application <strong>Trexin</strong> ("the Application"), 
+            developed by <strong>Radsm Softwares</strong> ("we", "us", or "our"). 
+          </p>
+          <p>
+            Trexin is designed as an <strong>offline-first</strong> personal finance tracker. We respect your privacy 
+            and are committed to protecting it. Because the Application operates primarily offline and stores information locally 
+            on your device, we do not access, collect, or store your personal financial data on remote servers.
+          </p>
+        </section>
+
+        <section id="data-collection">
+          <h3>2. Data Collection & Usage</h3>
+          <p><strong>Personal Financial Data:</strong></p>
+          <p>
+            All inputs, including income records, expenses, budgets, debt sheets, custom categories, subcategories, 
+            and payment methods, are stored locally on your device's internal database (IndexedDB/SQLite shell). 
+            This information is never transmitted to our servers, nor do we share or sell it to any third parties.
+          </p>
+          <p><strong>Personally Identifiable Information (PII):</strong></p>
+          <p>
+            We do not require you to register an account with us to use the Application. Consequently, we do not collect PII 
+            such as your name, email address, physical address, or phone number.
+          </p>
+        </section>
+
+        <section id="third-party">
+          <h3>3. Third-Party Services</h3>
+          <p>
+            The Application integrates certain third-party SDKs to facilitate optional account login and layout configurations. 
+            These services are governed by their respective privacy policies:
+          </p>
+          <ul>
+            <li>
+              <strong>Google Sign-In:</strong> If you choose to authenticate using Google Sign-In, Google will verify your identity. 
+              Only basic, non-sensitive preferences (such as token indicators) are utilized by the local application structure 
+              to manage session states.
+            </li>
+            <li>
+              <strong>Google Play Services:</strong> Used to manage installation metadata and app execution packages on Android.
+            </li>
+          </ul>
+        </section>
+
+        <section id="device-permissions">
+          <h3>4. Device Permissions</h3>
+          <p>
+            To support its core offline functions, the Application may request the following device permissions:
+          </p>
+          <ul>
+            <li>
+              <strong>Storage/Filesystem Access:</strong> Required only when you explicitly invoke the local backup and export features. 
+              This allows the Application to save your generated CSV files and JSON database backup files to your device's local Documents folder.
+            </li>
+            <li>
+              <strong>Internet Access:</strong> Used for authenticating OAuth flows (such as Google Sign-In verification). 
+              It is not used to transmit your financial records.
+            </li>
+          </ul>
+        </section>
+
+        <section id="retention">
+          <h3>5. Retention & Deletion</h3>
+          <p>
+            Because all database records are stored locally on your device, we have no mechanism to retrieve, delete, or modify 
+            your data for you.
+          </p>
+          <p>
+            <strong>Deleting your data:</strong> You can completely and permanently delete all your financial records and data 
+            stored by the app at any time by:
+          </p>
+          <ol>
+            <li>Uninstalling the Application from your device, or</li>
+            <li>Going to your device's Settings > Apps > Trexin > Clear Storage / Clear Data.</li>
+          </ol>
+        </section>
+
+        <section id="security">
+          <h3>6. Data Security</h3>
+          <p>
+            The security of your personal financial records relies on the security of your physical device. We recommend securing 
+            your device with a password, PIN, or biometric lock to prevent unauthorized access to your locally stored data. 
+            Because your database records are not uploaded to the cloud, breaches targeting Radsm Softwares' infrastructure 
+            cannot compromise your personal financial statements.
+          </p>
+        </section>
+
+        <section id="contact">
+          <h3>7. Contact Information</h3>
+          <p>
+            If you have any questions or feedback regarding this Privacy Policy, please contact us:
+          </p>
+          <ul>
+            <li><strong>Email:</strong> contact@radsm.com</li>
+            <li><strong>Website Inquiry:</strong> <a routerLink="/contact">radsm.com/contact</a></li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </div>
+</section>

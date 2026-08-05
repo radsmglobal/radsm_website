@@ -1,0 +1,199 @@
+<section class="page-hero page-hero--split" aria-labelledby="trexin-title">
+  <div class="page-hero__inner page-hero__split-grid">
+    <div class="page-hero__text-content">
+      <span class="product-badge">App Release</span>
+      <h1 id="trexin-title">Trexin Finance Platform</h1>
+      <p class="hero-tagline">
+        An elegant, local-first finance manager engineered for secure income, expense, budget, 
+        and debt tracking. 100% offline with zero remote data collection.
+      </p>
+      
+      <div class="platform-badges">
+        <span class="badge"><i class="dot dot-active"></i> Android App</span>
+        <span class="badge"><i class="dot dot-active"></i> Web Application</span>
+        <span class="badge badge-accent">Offline-First</span>
+      </div>
+
+      <div class="hero-actions">
+        <a class="button button--primary" routerLink="/contact">Request Integration</a>
+        <a class="button button--secondary" routerLink="/trexin-app/privacy">App Privacy Policy</a>
+      </div>
+    </div>
+
+    <aside class="page-hero__preview" aria-hidden="true">
+      <div class="premium-device">
+        <div class="device-notch"></div>
+        <div class="device-status-bar">
+          <span class="time">09:41</span>
+          <div class="icons">
+            <span class="signal">📶</span>
+            <span class="battery">🔋</span>
+          </div>
+        </div>
+        
+        <div class="device-app-container">
+          <header class="app-header">
+            <span class="app-logo">trexin</span>
+            <span class="app-avatar">AR</span>
+          </header>
+          
+          <main class="app-body">
+            <!-- Monthly Overview Card -->
+            <div class="app-balance-card">
+              <span class="card-label">Monthly Balance</span>
+              <span class="card-amount">$2,400.00</span>
+              <div class="card-stats">
+                <div class="stat">
+                  <span>Income</span>
+                  <strong class="text-success">+$4,500</strong>
+                </div>
+                <div class="stat">
+                  <span>Expenses</span>
+                  <strong class="text-danger">-$2,100</strong>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Quick budget tracker -->
+            <div class="app-budget-gauge">
+              <div class="gauge-header">
+                <span>Food Budget</span>
+                <span class="percent text-warning">84% Used</span>
+              </div>
+              <div class="gauge-bar-bg">
+                <div class="gauge-bar-fill warning"></div>
+              </div>
+            </div>
+
+            <!-- Recent list -->
+            <div class="app-section-title">Recent Transactions</div>
+            <div class="app-transactions-list">
+              <div class="tx-item">
+                <div class="tx-info">
+                  <span class="tx-title">Software Consulting</span>
+                  <span class="tx-cat">Income &bull; Bank</span>
+                </div>
+                <span class="tx-amount text-success">+$1,200.00</span>
+              </div>
+              
+              <div class="tx-item">
+                <div class="tx-info">
+                  <span class="tx-title">Organic Groceries</span>
+                  <span class="tx-cat">Food &bull; Credit Card</span>
+                </div>
+                <span class="tx-amount text-danger">-$124.50</span>
+              </div>
+
+              <div class="tx-item">
+                <div class="tx-info">
+                  <span class="tx-title">Coffee Shop</span>
+                  <span class="tx-cat">Leisure &bull; Cash</span>
+                </div>
+                <span class="tx-amount text-danger">-$6.50</span>
+              </div>
+            </div>
+          </main>
+
+          <footer class="app-tab-bar">
+            <span class="tab-item active">📊 Dashboard</span>
+            <span class="tab-item">📈 Analytics</span>
+            <span class="tab-item">💳 Debits</span>
+            <span class="tab-item">⚙️ Settings</span>
+          </footer>
+        </div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="content-section" aria-labelledby="app-overview-title">
+  <div class="content-section__inner">
+    <div class="section-header section-header--split">
+      <div>
+        <p class="section-eyebrow">Product Concept</p>
+        <h2 id="app-overview-title">Absolute privacy by architectural design.</h2>
+      </div>
+      <p>
+        Unlike cloud-dependent financial platforms that monetize your personal logs, Trexin is built as a local-first application. 
+        It stores all transaction data and debt records securely within the device's native database.
+      </p>
+    </div>
+
+    <div class="features-grid">
+      @for (feature of features; track feature.title) {
+        <article class="feature-card">
+          <div class="feature-card__icon-wrapper">
+            <span class="icon-label">{{ feature.title.charAt(0) }}</span>
+          </div>
+          <h3>{{ feature.title }}</h3>
+          <p>{{ feature.description }}</p>
+        </article>
+      }
+    </div>
+  </div>
+</section>
+
+<section class="content-section content-section--subtle" aria-labelledby="usage-features-title">
+  <div class="content-section__inner">
+    <div class="section-header section-header--center">
+      <p class="section-eyebrow">Detailed Usage Guides</p>
+      <h2 id="usage-features-title">Operational capabilities designed for daily utility.</h2>
+      <p>
+        Explore how each core functional block runs completely inside your device to deliver secure, daily utility.
+      </p>
+    </div>
+
+    <div class="usage-grid">
+      @for (module of usageModules; track module.title) {
+        <article class="usage-card">
+          <h3>{{ module.title }}</h3>
+          <ul class="usage-list">
+            @for (detail of module.usageDetails; track detail) {
+              <li>{{ detail }}</li>
+            }
+          </ul>
+        </article>
+      }
+    </div>
+  </div>
+</section>
+
+<section class="content-section" aria-labelledby="readiness-title">
+  <div class="content-section__inner">
+    <div class="readiness-panel">
+      <div class="readiness-content">
+        <p class="section-eyebrow">Launch Integration Parameters</p>
+        <h2 id="readiness-title">Ready for Store Publication</h2>
+        <p>
+          Trexin is package-configured under our release identifier <code>com.radsm.trexin</code> and compiles cleanly. 
+          Its local-first architecture makes compliance with Google Play Store and Apple App Store user data requirements extremely straightforward.
+        </p>
+        
+        <ul class="compliance-checklist">
+          <li><strong>Zero Remote Storage:</strong> No personal financial records or transaction history are transmitted to remote servers.</li>
+          <li><strong>Google Sign-In ready:</strong> Integrated through safe OAuth workflows for secure local preferences sync.</li>
+          <li><strong>Platform Compliance:</strong> Dedicated Privacy Policy available online for immediate developer console verification.</li>
+        </ul>
+      </div>
+
+      <div class="readiness-cta">
+        <h3>Looking for a similar custom app?</h3>
+        <p>
+          We can tailor the local-first architecture of Trexin to fit your corporate operations, field audits, 
+          or private ledger needs.
+        </p>
+        <a class="button button--primary" routerLink="/contact">Discuss Mobile App Project</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band" aria-labelledby="trexin-cta-title">
+  <div class="cta-band__inner">
+    <p class="section-eyebrow">Security & Release</p>
+    <h2 id="trexin-cta-title">Launch-ready mobile engineering standard.</h2>
+    <p>Read the official privacy parameters or start a conversation to design your custom mobile platform.</p>
+    <a class="button button--secondary" routerLink="/trexin-app/privacy">View App Privacy Policy</a>
+  </div>
+</section>
+

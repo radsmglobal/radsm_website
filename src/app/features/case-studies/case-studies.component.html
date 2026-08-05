@@ -1,0 +1,47 @@
+<section class="page-hero page-hero--light" aria-labelledby="case-studies-title">
+  <div class="page-hero__inner">
+    <p class="section-eyebrow">Case Studies</p>
+    <h1 id="case-studies-title">Proof-led product engineering for business-critical platforms.</h1>
+    <p>
+      These representative engagements show how Radsm approaches enterprise software work: clarify the workflow,
+      design for real users, and build systems that can keep improving.
+    </p>
+  </div>
+</section>
+
+<section class="content-section" aria-labelledby="selected-work-title">
+  <div class="content-section__inner">
+    <div class="section-header section-header--split">
+      <div>
+        <p class="section-eyebrow">Selected Work</p>
+        <h2 id="selected-work-title">From operational friction to scalable digital products.</h2>
+      </div>
+      <p>
+        Our case study format focuses on the business challenge, the engineering response, and the operational result.
+      </p>
+    </div>
+
+    <div class="case-list">
+      @for (caseStudy of caseStudies; track caseStudy.title) {
+        <article class="case-card">
+          <span>{{ caseStudy.sector }}</span>
+          <h3>{{ caseStudy.title }}</h3>
+          <div class="case-card__columns">
+            <p><strong>Challenge</strong>{{ caseStudy.challenge }}</p>
+            <p><strong>Solution</strong>{{ caseStudy.solution }}</p>
+            <p><strong>Outcome</strong>{{ caseStudy.outcome }}</p>
+          </div>
+        </article>
+      }
+    </div>
+  </div>
+</section>
+
+<section class="cta-band" aria-labelledby="case-cta-title">
+  <div class="cta-band__inner">
+    <p class="section-eyebrow">Your Outcome</p>
+    <h2 id="case-cta-title">Let us shape the next success story.</h2>
+    <p>Bring us the workflow, product idea, or modernization problem. We will help turn it into a practical delivery plan.</p>
+    <a class="button button--secondary" routerLink="/contact">Discuss Your Project</a>
+  </div>
+</section>

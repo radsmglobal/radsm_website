@@ -1,0 +1,269 @@
+<section class="hero" aria-labelledby="home-hero-title">
+  <div class="hero__inner">
+    <div class="hero__content">
+      <p class="hero__eyebrow">Radsm Softwares | Smart AI Solutions</p>
+      <h1 id="home-hero-title" class="hero__title">
+        Premium software engineering for enterprise growth.
+      </h1>
+      <p class="hero__copy">
+        We design and build web and mobile platforms that help corporate teams modernize operations,
+        launch new products, and move with confidence.
+      </p>
+      <div class="hero__actions" aria-label="Primary actions">
+        <a class="button button--primary" routerLink="/contact">Start a Project</a>
+        <a class="button button--secondary" routerLink="/services">Explore Services</a>
+      </div>
+    </div>
+
+    <aside class="hero__panel" aria-label="Radsm delivery strengths">
+      <div class="orbit-mark" aria-hidden="true">
+        <img src="assets/brand/radsm-mark.svg" alt="">
+      </div>
+      <dl class="hero__stats">
+        <div>
+          <dt>Focus</dt>
+          <dd>B2B</dd>
+        </div>
+        <div>
+          <dt>Delivery</dt>
+          <dd>End-to-end</dd>
+        </div>
+        <div>
+          <dt>Platforms</dt>
+          <dd>Web + Mobile</dd>
+        </div>
+      </dl>
+    </aside>
+  </div>
+</section>
+
+<section class="proof-strip" aria-label="Radsm operating strengths">
+  <div class="proof-strip__inner">
+    @for (item of proofPoints; track item.label) {
+      <article>
+        <strong>{{ item.value }}</strong>
+        <span>{{ item.label }}</span>
+      </article>
+    }
+  </div>
+</section>
+
+<section class="services-overview" aria-labelledby="services-overview-title">
+  <div class="services-overview__inner">
+    <div class="section-header section-header--split">
+      <div>
+        <p class="section-eyebrow">Core Services</p>
+        <h2 id="services-overview-title">Built for the demands of serious businesses.</h2>
+      </div>
+      <p>
+        Radsm partners with enterprise teams from strategy to launch, balancing architecture discipline
+        with a refined product experience.
+      </p>
+    </div>
+
+    <div class="services-grid">
+      @for (service of services; track service.title) {
+        <article class="service-card">
+          <span class="service-card__metric">{{ service.metric }}</span>
+          <h3>{{ service.title }}</h3>
+          <p>{{ service.description }}</p>
+        </article>
+      }
+    </div>
+  </div>
+</section>
+
+<section class="featured-product content-section" aria-labelledby="featured-product-title">
+  <div class="content-section__inner">
+    <div class="featured-product__wrapper">
+      <div class="featured-product__content">
+        <p class="section-eyebrow">Featured App Launch</p>
+        <h2 id="featured-product-title">Trexin – Offline-First Personal Finance Tracker</h2>
+        <p>
+          A premier showcase of our mobile engineering capabilities. Trexin delivers a secure, local-first finance manager 
+          supporting budgeting, visual insights, CSV export, and localized encryption boundaries.
+        </p>
+        <div class="featured-product__highlights">
+          <div>
+            <strong>100%</strong>
+            <span>Offline-First Storage</span>
+          </div>
+          <div>
+            <strong>Capacitor 8</strong>
+            <span>Native Engine</span>
+          </div>
+          <div>
+            <strong>Zero</strong>
+            <span>Data Collection</span>
+          </div>
+        </div>
+        <div class="featured-product__actions">
+          <a class="button button--primary" routerLink="/trexin-app">Explore Trexin Features</a>
+          <a class="button button--secondary" routerLink="/trexin-app/privacy">App Privacy Policy</a>
+        </div>
+      </div>
+      
+      <aside class="featured-product__image-panel" aria-hidden="true">
+        <div class="premium-device">
+          <div class="device-notch"></div>
+          <div class="device-status-bar">
+            <span class="time">09:41</span>
+            <div class="icons">
+              <span class="signal">📶</span>
+              <span class="battery">🔋</span>
+            </div>
+          </div>
+          
+          <div class="device-app-container">
+            <header class="app-header">
+              <span class="app-logo">trexin</span>
+              <span class="app-avatar">AR</span>
+            </header>
+            
+            <main class="app-body">
+              <!-- Monthly Overview Card -->
+              <div class="app-balance-card">
+                <span class="card-label">Monthly Balance</span>
+                <span class="card-amount">$2,400.00</span>
+                <div class="card-stats">
+                  <div class="stat">
+                    <span>Income</span>
+                    <strong class="text-success">+$4,500</strong>
+                  </div>
+                  <div class="stat">
+                    <span>Expenses</span>
+                    <strong class="text-danger">-$2,100</strong>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Quick budget tracker -->
+              <div class="app-budget-gauge">
+                <div class="gauge-header">
+                  <span>Food Budget</span>
+                  <span class="percent text-warning">84% Used</span>
+                </div>
+                <div class="gauge-bar-bg">
+                  <div class="gauge-bar-fill warning" style="width: 84%"></div>
+                </div>
+              </div>
+
+              <!-- Recent list -->
+              <div class="app-section-title">Recent Transactions</div>
+              <div class="app-transactions-list">
+                <div class="tx-item">
+                  <div class="tx-info">
+                    <span class="tx-title">Software Consulting</span>
+                    <span class="tx-cat">Income &bull; Bank</span>
+                  </div>
+                  <span class="tx-amount text-success">+$1,200.00</span>
+                </div>
+                
+                <div class="tx-item">
+                  <div class="tx-info">
+                    <span class="tx-title">Organic Groceries</span>
+                    <span class="tx-cat">Food &bull; Credit Card</span>
+                  </div>
+                  <span class="tx-amount text-danger">-$124.50</span>
+                </div>
+
+                <div class="tx-item">
+                  <div class="tx-info">
+                    <span class="tx-title">Coffee Shop</span>
+                    <span class="tx-cat">Leisure &bull; Cash</span>
+                  </div>
+                  <span class="tx-amount text-danger">-$6.50</span>
+                </div>
+              </div>
+            </main>
+
+            <footer class="app-tab-bar">
+              <span class="tab-item active">📊 Dashboard</span>
+              <span class="tab-item">📈 Analytics</span>
+              <span class="tab-item">💳 Debits</span>
+              <span class="tab-item">⚙️ Settings</span>
+            </footer>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="capabilities" aria-labelledby="capabilities-title">
+  <div class="capabilities__inner">
+    <div class="section-header">
+      <p class="section-eyebrow">Why Radsm</p>
+      <h2 id="capabilities-title">A delivery partner for high-trust software work.</h2>
+      <p>
+        We combine senior engineering judgment, practical product thinking, and clean execution standards
+        so your platform can support real enterprise use.
+      </p>
+    </div>
+
+    <div class="capability-list">
+      @for (capability of capabilities; track capability.title) {
+        <article class="capability-item">
+          <h3>{{ capability.title }}</h3>
+          <p>{{ capability.description }}</p>
+        </article>
+      }
+    </div>
+  </div>
+</section>
+
+<section class="process" aria-labelledby="process-title">
+  <div class="process__inner">
+    <div class="section-header section-header--center">
+      <p class="section-eyebrow">Delivery Model</p>
+      <h2 id="process-title">A clear path from idea to production.</h2>
+      <p>
+        Our process keeps executive goals, product quality, and engineering control aligned through every phase.
+      </p>
+    </div>
+
+    <div class="process-grid">
+      @for (step of process; track step.step) {
+        <article class="process-card">
+          <span>{{ step.step }}</span>
+          <h3>{{ step.title }}</h3>
+          <p>{{ step.description }}</p>
+        </article>
+      }
+    </div>
+  </div>
+</section>
+
+<section class="industries" aria-labelledby="industries-title">
+  <div class="industries__inner">
+    <div class="industries__content">
+      <p class="section-eyebrow">Industries</p>
+      <h2 id="industries-title">Software for teams that cannot afford fragile systems.</h2>
+      <p>
+        From internal platforms to customer-facing products, we build systems for business-critical workflows,
+        integrations, and growth stages.
+      </p>
+      <a class="button button--primary" routerLink="/case-studies">View Case Studies</a>
+    </div>
+
+    <div class="industry-list">
+      @for (industry of industries; track industry.name) {
+        <article>
+          <h3>{{ industry.name }}</h3>
+          <p>{{ industry.focus }}</p>
+        </article>
+      }
+    </div>
+  </div>
+</section>
+
+<section class="cta-band" aria-labelledby="cta-title">
+  <div class="cta-band__inner">
+    <p class="section-eyebrow">Next Step</p>
+    <h2 id="cta-title">Bring Radsm into your next platform initiative.</h2>
+    <p>
+      Share the challenge, the business goal, or the system you want to modernize. We will help shape the route forward.
+    </p>
+    <a class="button button--secondary" routerLink="/contact">Contact Radsm</a>
+  </div>
+</section>

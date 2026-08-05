@@ -1,0 +1,62 @@
+<section class="page-hero page-hero--light" aria-labelledby="contact-title">
+  <div class="page-hero__inner">
+    <p class="section-eyebrow">Contact</p>
+    <h1 id="contact-title">Let us shape your next software initiative.</h1>
+    <p>
+      Tell us about the product, platform, workflow, or modernization challenge. Radsm will help translate it into
+      a practical path for design, engineering, and delivery.
+    </p>
+  </div>
+</section>
+
+<section class="content-section" aria-labelledby="contact-options-title">
+  <div class="content-section__inner contact-grid">
+    <div>
+      <p class="section-eyebrow">Start Here</p>
+      <h2 id="contact-options-title">The right conversation for the work ahead.</h2>
+      <p>
+        The best first step is a focused conversation about the business outcome, current constraints,
+        technical environment, and timeline. We will respond with practical next steps.
+      </p>
+
+      <div class="contact-options">
+        @for (option of contactOptions; track option.title) {
+          <article>
+            <h3>{{ option.title }}</h3>
+            <p>{{ option.description }}</p>
+            <a [href]="'mailto:' + option.detail">{{ option.detail }}</a>
+          </article>
+        }
+      </div>
+    </div>
+
+    <form class="contact-form" aria-label="Project inquiry form">
+      <label>
+        Name
+        <input type="text" name="name" autocomplete="name" placeholder="Your name">
+      </label>
+      <label>
+        Work email
+        <input type="email" name="email" autocomplete="email" placeholder="name@company.com">
+      </label>
+      <label>
+        Company
+        <input type="text" name="company" autocomplete="organization" placeholder="Company name">
+      </label>
+      <label>
+        Project focus
+        <select name="focus">
+          <option>Enterprise web application</option>
+          <option>Mobile application</option>
+          <option>Product modernization</option>
+          <option>Cloud and API engineering</option>
+        </select>
+      </label>
+      <label>
+        What are you planning?
+        <textarea name="message" rows="6" placeholder="Share the goal, timeline, current system, or challenge."></textarea>
+      </label>
+      <button class="button button--primary" type="button">Prepare Inquiry</button>
+    </form>
+  </div>
+</section>

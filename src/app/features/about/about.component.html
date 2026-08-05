@@ -1,0 +1,67 @@
+<section class="page-hero page-hero--light" aria-labelledby="about-title">
+  <div class="page-hero__inner">
+    <p class="section-eyebrow">About Radsm</p>
+    <h1 id="about-title">Smart AI Solutions, engineered with discipline.</h1>
+    <p>
+      Radsm Softwares is a premium software partner for enterprises that value clarity, scalability,
+      polished product experiences, and long-term technical quality.
+    </p>
+  </div>
+</section>
+
+<section class="content-section" aria-labelledby="who-we-are-title">
+  <div class="content-section__inner about-grid">
+    <div>
+      <p class="section-eyebrow">Who We Are</p>
+      <h2 id="who-we-are-title">A focused team for serious software initiatives.</h2>
+      <p>
+        We work with businesses that need more than code output. Radsm brings product thinking, frontend craft,
+        backend discipline, and release readiness into one coherent delivery approach.
+      </p>
+      <p>
+        Our work is shaped for B2B platforms, enterprise portals, mobile workflows, modernization programs,
+        and digital products where quality directly affects business performance.
+      </p>
+    </div>
+
+    <div class="value-panel">
+      @for (item of values; track item.value) {
+        <article>
+          <strong>{{ item.value }}</strong>
+          <span>{{ item.label }}</span>
+        </article>
+      }
+    </div>
+  </div>
+</section>
+
+<section class="content-section content-section--subtle" aria-labelledby="principles-title">
+  <div class="content-section__inner">
+    <div class="section-header section-header--center">
+      <p class="section-eyebrow">Principles</p>
+      <h2 id="principles-title">How we make the work dependable.</h2>
+      <p>
+        The best enterprise software is not accidental. It comes from disciplined decisions, clear ownership,
+        and a strong respect for the people who use and maintain it.
+      </p>
+    </div>
+
+    <div class="principle-grid">
+      @for (principle of principles; track principle.title) {
+        <article class="principle-card">
+          <h3>{{ principle.title }}</h3>
+          <p>{{ principle.description }}</p>
+        </article>
+      }
+    </div>
+  </div>
+</section>
+
+<section class="cta-band" aria-labelledby="about-cta-title">
+  <div class="cta-band__inner">
+    <p class="section-eyebrow">Work With Us</p>
+    <h2 id="about-cta-title">Build with a partner that treats quality as strategy.</h2>
+    <p>When your software needs to feel premium and perform under pressure, Radsm is ready to help.</p>
+    <a class="button button--secondary" routerLink="/contact">Start the Conversation</a>
+  </div>
+</section>

@@ -1,0 +1,74 @@
+<section class="page-hero page-hero--light" aria-labelledby="services-title">
+  <div class="page-hero__inner">
+    <p class="section-eyebrow">Services</p>
+    <h1 id="services-title">Enterprise software services for ambitious digital products.</h1>
+    <p>
+      Radsm Softwares helps organizations design, build, modernize, and scale web and mobile platforms
+      with a delivery model grounded in quality, clarity, and business outcomes.
+    </p>
+  </div>
+</section>
+
+<section class="content-section" aria-labelledby="service-lines-title">
+  <div class="content-section__inner">
+    <div class="section-header section-header--split">
+      <div>
+        <p class="section-eyebrow">Service Lines</p>
+        <h2 id="service-lines-title">From concept to production-ready systems.</h2>
+      </div>
+      <p>
+        Every engagement is shaped around the product stage, technical constraints, stakeholder expectations,
+        and operational demands of your business.
+      </p>
+    </div>
+
+    <div class="detail-grid">
+      @for (service of services; track service.title) {
+        <article class="detail-card">
+          <h3>{{ service.title }}</h3>
+          <p>{{ service.summary }}</p>
+          <ul>
+            @for (deliverable of service.deliverables; track deliverable) {
+              <li>{{ deliverable }}</li>
+            }
+          </ul>
+          @if (service.showcaseUrl && service.showcaseText) {
+            <div class="detail-card__showcase">
+              <a [routerLink]="service.showcaseUrl" class="showcase-link">{{ service.showcaseText }} &rarr;</a>
+            </div>
+          }
+        </article>
+      }
+    </div>
+  </div>
+</section>
+
+<section class="content-section content-section--dark" aria-labelledby="engagement-title">
+  <div class="content-section__inner">
+    <div class="section-header section-header--center">
+      <p class="section-eyebrow">Engagement Models</p>
+      <h2 id="engagement-title">Choose the right level of support.</h2>
+      <p>
+        Whether you need direction, a product team, or long-term engineering partnership, Radsm can meet the work at its current stage.
+      </p>
+    </div>
+
+    <div class="model-grid">
+      @for (model of engagementModels; track model.title) {
+        <article class="model-card">
+          <h3>{{ model.title }}</h3>
+          <p>{{ model.description }}</p>
+        </article>
+      }
+    </div>
+  </div>
+</section>
+
+<section class="cta-band" aria-labelledby="services-cta-title">
+  <div class="cta-band__inner">
+    <p class="section-eyebrow">Project Fit</p>
+    <h2 id="services-cta-title">Have a product, platform, or modernization goal?</h2>
+    <p>Tell us what you are building and we will help define the most effective route to delivery.</p>
+    <a class="button button--secondary" routerLink="/contact">Talk to Radsm</a>
+  </div>
+</section>

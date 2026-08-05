@@ -1,0 +1,56 @@
+<header class="site-header">
+  <nav class="site-header__inner" aria-label="Primary navigation">
+    <a class="brand" routerLink="/" aria-label="Radsm Softwares home" (click)="closeMobileMenu()">
+      <img class="brand__mark" src="assets/brand/radsm-mark.svg" alt="" width="44" height="44">
+      <span class="brand__wordmark">rad<span>sm</span></span>
+      <span class="brand__tagline">Smart AI Solutions</span>
+    </a>
+
+    <div class="site-header__links">
+      @for (item of navItems; track item.path) {
+        <a
+          [routerLink]="item.path"
+          routerLinkActive="site-header__link--active"
+          class="site-header__link"
+        >
+          {{ item.label }}
+        </a>
+      }
+    </div>
+
+    <a class="site-header__cta" routerLink="/contact">Start a Project</a>
+
+    <button
+      class="site-header__menu-button"
+      type="button"
+      aria-label="Toggle navigation menu"
+      aria-controls="mobile-navigation"
+      [attr.aria-expanded]="isMobileMenuOpen"
+      (click)="toggleMobileMenu()"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <div
+    id="mobile-navigation"
+    class="site-header__mobile-panel"
+    [class.site-header__mobile-panel--open]="isMobileMenuOpen"
+  >
+    <div class="site-header__mobile-links">
+      @for (item of navItems; track item.path) {
+        <a
+          [routerLink]="item.path"
+          routerLinkActive="site-header__mobile-link--active"
+          class="site-header__mobile-link"
+          (click)="closeMobileMenu()"
+        >
+          {{ item.label }}
+        </a>
+      }
+      <a class="site-header__mobile-cta" routerLink="/contact" (click)="closeMobileMenu()">Start a Project</a>
+    </div>
+  </div>
+</header>

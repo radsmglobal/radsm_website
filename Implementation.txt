@@ -1,0 +1,42 @@
+Act as a Principal Frontend Engineer and Enterprise Angular Architect. 
+
+I need you to generate the boilerplate, architecture, and core structure for an enterprise-grade, high-class corporate website for my software company.
+
+Here are the company details:
+- Name: Radsm Softwares
+- Tagline: Smart AI Solutions
+- Core Services: End-to-end software development (Web and Mobile app development)
+- Target Audience: Enterprise clients, B2B, corporations looking for premium tech solutions.
+
+Technical Requirements & Constraints:
+
+1. Stack & Architecture:
+- Use Angular (latest stable version) with standalone components.
+- Implement a clean, modular folder structure separating Core, Shared, Features, and Styles.
+- Implement lazy loading for all primary routes (Home, Services, Case Studies, About, Contact).
+
+2. Enterprise SCSS Styling (Strict Architecture):
+- Absolutely NO hardcoded styles, inline styles, or magic layout numbers.
+- Create a dedicated typography and theming system using SCSS variables or CSS Custom Properties (variables).
+- Colors: Define a premium corporate palette (e.g., Deep Slate/Navy Blue as primary, Crisp white/light gray backgrounds, and a tech-forward Accent color like a vibrant electric blue or emerald green).
+- Typography: Use a high-end corporate font pair (e.g., Inter or Roboto for body, Merriweather or a bold Sans-Serif for headings). Define variables for font sizes, line heights, and weights.
+- Spacing: Implement a strict spacing scale (e.g., $spacing-xs, $spacing-sm, $spacing-md, $spacing-lg, $spacing-xl).
+
+3. Responsive Layout:
+- The layout must be fully responsive, optimized for Desktop, Tablet, and Mobile.
+- Use CSS Flexbox and CSS Grid driven exclusively by variables/mixins for layouts.
+- Include fluid typography that scales beautifully based on the viewport.
+
+4. SEO Optimization:
+- Ensure semantic HTML5 tags are used throughout (header, main, section, footer, article, nav).
+- Set up Angular's Title and Meta services in the core components to dynamically update Meta Tags, Open Graph tags, and descriptions for every route.
+- Include placeholders for schema.json structured data for a "SoftwareApplication" / "LocalBusiness".
+
+What you need to output:
+1. The enterprise folder structure layout.
+2. The core global SCSS variables file (`_variables.scss` or `_theme.scss`) covering colors, typography scale, spacing scale, and responsive breakpoints.
+3. The main `app.routes.ts` file showing the lazy-loaded architecture.
+4. The HTML and SCSS code for a stunning, high-converting Corporate Hero Section and Services Overview Section for the homepage, demonstrating the use of your custom variables.
+5. An example of how the SEO Meta Service is handled inside a component constructor.
+
+Make the code incredibly clean, well-commented, production-ready, and fitting for a multi-million dollar software enterprise.

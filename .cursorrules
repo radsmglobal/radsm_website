@@ -1,0 +1,12 @@
+Read AGENTS.md before editing this project.
+
+AGENTS.md is the source of truth for:
+- Angular standalone architecture
+- lazy-loaded route pattern
+- SCSS theme and layout rules
+- Radsm brand palette
+- enterprise website content tone
+- SEO metadata pattern
+- verification checklist
+
+Do not introduce conflicting conventions. Preserve the existing Radsm Softwares design system and update patterns.
